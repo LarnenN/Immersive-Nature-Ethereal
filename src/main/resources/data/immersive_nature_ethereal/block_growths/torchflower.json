@@ -1,0 +1,38 @@
+{
+  "area_condition": {
+    "must_have": {
+      "blocks": "#immersive_nature:grass_spread_source",
+      "predicate_type": "immersive_nature:block_set_match"
+    },
+    "radiusX": 8,
+    "radiusY": 2,
+    "radiusZ": 8,
+    "requiredAmount": 1,
+    "type": "generate_if_not_too_many",
+    "includes": [
+      "minecraft:pitcher_plant"
+    ]
+  },
+  "growth_chance": 0.00003,
+  "growth_for_face": [
+    {
+      "direction": "up",
+      "growth": [
+        {
+          "data": {
+            "block": {
+              "Name": "minecraft:torchflower"
+            }
+          },
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "owners": "#immersive_nature:grassy_blocks",
+  "replacing_target": {
+    "block": "minecraft:air",
+    "predicate_type": "minecraft:random_block_match",
+    "probability": 0.4
+  }
+}

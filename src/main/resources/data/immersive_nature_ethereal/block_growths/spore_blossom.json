@@ -1,0 +1,43 @@
+{
+  "area_condition": {
+    "radiusX": 8,
+    "radiusY": 6,
+    "radiusZ": 8,
+    "requiredAmount": 1,
+    "type": "generate_if_not_too_many"
+  },
+  "position_predicates": [
+    {
+      "biomes": [
+        "minecraft:lush_caves"
+      ],
+      "type": "biome_match"
+    }
+  ],
+  "growth_chance": 0.0002,
+  "growth_for_face": [
+    {
+      "direction": "down",
+      "growth": [
+        {
+          "data": {
+            "block": {
+              "Name": "minecraft:spore_blossom"
+            }
+          },
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "owners": [
+    "minecraft:moss_block"
+  ],
+  "replacing_target": {
+    "blocks": [
+      "minecraft:air",
+      "minecraft:cave_air"
+    ],
+    "predicate_type": "immersive_nature:block_set_match"
+  }
+}

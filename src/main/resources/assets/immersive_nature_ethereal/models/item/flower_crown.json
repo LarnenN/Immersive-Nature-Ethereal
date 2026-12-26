@@ -1,0 +1,116 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "immersive_nature_ethereal:item/flower_crown"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "immersive_nature_ethereal:look": 0.02
+      },
+      "model": "immersive_nature_ethereal:item/flower_crown_bee"
+    },
+    {
+      "predicate": {
+        "immersive_nature_ethereal:look": 0.03
+      },
+      "model": "immersive_nature_ethereal:item/flower_crown_jar"
+    },
+    {
+      "predicate": {
+        "immersive_nature_ethereal:look": 0.04
+      },
+      "model": "immersive_nature_ethereal:item/flower_crown_bob"
+    },
+    {
+      "predicate": {
+        "immersive_nature_ethereal:look": 0.05
+      },
+      "model": "immersive_nature_ethereal:item/flower_crown_ace"
+    },
+    {
+      "predicate": {
+        "immersive_nature_ethereal:look": 0.06
+      },
+      "model": "immersive_nature_ethereal:item/flower_crown_aro"
+    },
+    {
+      "predicate": {
+        "immersive_nature_ethereal:look": 0.07
+      },
+      "model": "immersive_nature_ethereal:item/flower_crown_bi"
+    },
+    {
+      "predicate": {
+        "immersive_nature_ethereal:look": 0.08
+      },
+      "model": "immersive_nature_ethereal:item/flower_crown_enby"
+    },
+    {
+      "predicate": {
+        "immersive_nature_ethereal:look": 0.09
+      },
+      "model": "immersive_nature_ethereal:item/flower_crown_gay"
+    },
+    {
+      "predicate": {
+        "immersive_nature_ethereal:look": 0.1
+      },
+      "model": "immersive_nature_ethereal:item/flower_crown_lesbian"
+    },
+    {
+      "predicate": {
+        "immersive_nature_ethereal:look": 0.11
+      },
+      "model": "immersive_nature_ethereal:item/flower_crown_rainbow"
+    },
+    {
+      "predicate": {
+        "immersive_nature_ethereal:look": 0.12
+      },
+      "model": "immersive_nature_ethereal:item/flower_crown_trans"
+    },
+    {
+      "predicate": {
+        "immersive_nature_ethereal:look": 0.13
+      },
+      "model": "immersive_nature_ethereal:item/flower_crown_pan"
+    },
+    {
+      "predicate": {
+        "immersive_nature_ethereal:look": 0.14
+      },
+      "model": "immersive_nature_ethereal:item/flower_crown_intersex"
+    },
+    {
+      "predicate": {
+        "immersive_nature_ethereal:look": 0.15
+      },
+      "model": "immersive_nature_ethereal:item/flower_crown_genderqueer"
+    },
+    {
+      "predicate": {
+        "immersive_nature_ethereal:look": 0.16
+      },
+      "model": "immersive_nature_ethereal:item/flower_crown_fluid"
+    },
+    {
+      "predicate": {
+        "immersive_nature_ethereal:look": 0.17
+      },
+      "model": "immersive_nature_ethereal:item/flower_crown_flax"
+    },
+    {
+      "predicate": {
+        "immersive_nature_ethereal:look": 0.18
+      },
+      "model": "immersive_nature_ethereal:item/flower_crown_nekomaster"
+    },
+    {
+      "predicate": {
+        "immersive_nature_ethereal:look": 0.19
+      },
+      "model": "immersive_nature_ethereal:item/flower_crown_akashii"
+    }
+  ]
+}

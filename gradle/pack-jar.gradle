@@ -1,0 +1,46 @@
+// Immersive Nature: write the finished jar again as tightly as a zip can be: without entries for folders, every file
+// either packed or stored as it is, whichever is smaller (tiny pictures only grow from packing).
+// The files themselves stay exactly the same.
+import java.time.LocalDateTime
+import java.util.zip.CRC32
+import java.util.zip.Deflater
+import java.util.zip.ZipEntry
+import java.util.zip.ZipFile
+import java.util.zip.ZipOutputStream
+
+remapJar {
+    doLast {
+        File jar = archiveFile.get().asFile
+        def packed = new ByteArrayOutputStream()
+        def out = new ZipOutputStream(packed)
+        out.level = Deflater.BEST_COMPRESSION
+        def zip = new ZipFile(jar)
+        zip.entries().each { ZipEntry old ->
+            if (old.directory) return
+            byte[] data = zip.getInputStream(old).bytes
+            def deflater = new Deflater(Deflater.BEST_COMPRESSION, true)
+            deflater.setInput(data)
+            deflater.finish()
+            byte[] buf = new byte[8192]
+            long size = 0
+            while (!deflater.finished()) size += deflater.deflate(buf)
+            deflater.end()
+            boolean pack = size < data.length
+            def crc = new CRC32()
+            crc.update(data)
+            def entry = new ZipEntry(old.name)
+            entry.timeLocal = LocalDateTime.of(1980, 2, 1, 0, 0)
+            entry.method = pack ? ZipEntry.DEFLATED : ZipEntry.STORED
+            // known beforehand, they need no extra record after the file
+            entry.size = data.length
+            entry.compressedSize = pack ? size : data.length
+            entry.crc = crc.value
+            out.putNextEntry(entry)
+            out.write(data)
+            out.closeEntry()
+        }
+        zip.close()
+        out.close()
+        if (packed.size() < jar.length()) jar.bytes = packed.toByteArray()
+    }
+}

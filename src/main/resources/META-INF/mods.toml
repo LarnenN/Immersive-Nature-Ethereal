@@ -1,0 +1,40 @@
+modLoader = "javafml"
+loaderVersion = "[47,)"
+license = "GPL-3.0-or-later"
+issueTrackerURL = "https://github.com/LarnenN/Immersive-Nature/issues"
+
+[[mods]]
+modId = "immersive_nature_ethereal"
+version = "${version}"
+displayName = "Immersive Nature: Ethereal (deco)"
+authors = "Immersive Studio Team; the flower crown, the ice sickle and the golden moss clumps come from Immersive Weathering (Ordana, MehVahdJukaar, Keybounce)"
+credits = "Immersive Weathering (LGPL-3.0): see LICENSE in the jar"
+logoFile = "icon.png"
+displayURL = "https://github.com/LarnenN/Immersive-Nature"
+description = '''
+Decorative addon for Immersive Nature: a flower crown with 18 more looks, falling petals and bees that follow you, an ice sickle and golden moss clumps.
+Torchflowers and pitcher plants grow on grass by themselves, spore blossoms on the moss ceilings of lush caves.
+Rename the crown to a number from 2 to 19 on an anvil to change its look.
+'''
+
+[[dependencies.immersive_nature_ethereal]]
+modId = "forge"
+mandatory = true
+versionRange = "[47,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.immersive_nature_ethereal]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.20.1]"
+ordering = "NONE"
+side = "BOTH"
+
+# up to 2.4.0 the items of this addon were in the main mod itself
+[[dependencies.immersive_nature_ethereal]]
+modId = "immersive_nature"
+mandatory = true
+versionRange = "[1.20.1-2.5.0,)"
+ordering = "AFTER"
+side = "BOTH"
